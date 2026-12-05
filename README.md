@@ -7,11 +7,12 @@ Deadline: 2026-12-07 08:00
 ## Run
 
 ```bash
-pip install Pillow
-python3 generate_news_image.py
+python3 main.py
 ```
 
-This writes `output.png` (1024x1024).
+This writes `/output/entry.png` (1024x1024) when `/output` exists, otherwise `output.png`. `main.py` uses only the Python standard library — no Pillow, no network, deterministic output.
+
+`generate_news_image.py` is the earlier Pillow reference version (run `pip install Pillow` then `python3 generate_news_image.py` to reproduce the original `output.png`).
 
 ## Headlines (Dec 5, 2026, sources: BBC / Reuters / Japan Times)
 
